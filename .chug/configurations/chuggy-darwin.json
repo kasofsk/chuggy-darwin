@@ -3,7 +3,7 @@
   "name": "chuggy-darwin",
   "configuration": {
     "version": 3,
-    "image": "registry.chuggy.internal/chuggy/worker@sha256:0d432c43f51470a608b0e121165f5805429611df56632939d1d19f99a437161d",
+    "image": "registry.chuggy.internal/chuggy/worker@sha256:699b15513fb39f8b199b72f7251a581309e4c54448c38723ca49d68351ed77cd",
     "workloads": {
       "build": {
         "runner": "Agent",
